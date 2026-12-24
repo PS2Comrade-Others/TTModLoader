@@ -1,4 +1,4 @@
-package dev.ps2comrade.ttml;
+package ttml;
 
 import java.io.File;
 import java.lang.instrument.ClassFileTransformer;
@@ -21,7 +21,7 @@ public class Pipeline implements ClassFileTransformer {
             name.startsWith("javax/") ||
             name.startsWith("sun/") ||
             name.startsWith("jdk/") ||
-            name.startsWith("dev/ps2comrade/ttml/") ||
+            name.startsWith("ttml/") ||
             name.startsWith("org/objectweb/asm/")) return null;
 
         byte[] cur = buf;

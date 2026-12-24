@@ -1,4 +1,4 @@
-package dev.ps2comrade.ttml;
+package ttml;
 
 import java.io.File;
 import java.lang.instrument.Instrumentation;

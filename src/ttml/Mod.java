@@ -1,4 +1,4 @@
-package dev.ps2comrade.ttml;
+package ttml;
 
 public interface Mod {
     byte[] transform(String name, byte[] bytes);

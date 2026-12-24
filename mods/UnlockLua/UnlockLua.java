@@ -1,4 +1,4 @@
-import dev.ps2comrade.ttml.Mod;
+import ttml.Mod;
 import org.objectweb.asm.*;
 
 public class UnlockLua implements Mod {
