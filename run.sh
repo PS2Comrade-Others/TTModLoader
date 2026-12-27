@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 TTML_DIR="$(cd "$(dirname "$0")" && pwd)"
-GAME_DIR="/data/Goyims/tt/TheoTown"
+GAME_DIR="your-game-folder"
 
 cd "$GAME_DIR"
 exec /usr/lib/jvm/java-21-openjdk/bin/java \
