@@ -1,4 +1,5 @@
 {
-  "id": "unlock-lua",
-  "transformer": "UnlockLua"
+  "id": "example-mod",
+  "version": "1.0",
+  "transformer": "ExampleMod"
 }

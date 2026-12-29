@@ -6,7 +6,7 @@ TTML or TTModLoader is just a modloader for your favourite city builder.
 
 ## setup
 donwload asm from https://repo1.maven.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar and place `asm-9.7.1.jar` in `lib/`. 
-
+and jdk21 is recommended (change the jdk version in build shell scripts if you want to use a separate jdk version, note do at your own precautions)
 ## build
 
 ``sh
