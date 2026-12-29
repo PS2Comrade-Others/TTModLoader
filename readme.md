@@ -48,8 +48,8 @@ java -Dttml.dump=true -javaagent:/path/to/TTModLoader.jar=/path/to/mods -cp Theo
 2. In Steam, right-click TheoTown → **Properties → General → Launch Options**.
 3. Add the agent flag so it loads automatically:
 -javaagent:TTModLoader.jar=mods %command%
-
-*(If Steam's bundled launcher ignores the flag directly, add `-javaagent:TTModLoader.jar=mods` to the game's launch config/JVM args instead.)*
+> [!NOTE]
+> *If Steam's bundled launcher ignores the flag directly, add `-javaagent:TTModLoader.jar=mods` to the game's launch config/JVM args instead.*
 
 ## Docs
 
