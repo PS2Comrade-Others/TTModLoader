@@ -1,6 +1,8 @@
-# TTModLoader or TTML
+<img src="https://github.com/PS2Comrade/pictures/blob/master/ttml.png" alt="TTML">
 
-just a modloader for your favourite city builder.
+# TTModLoader
+
+TTML or TTModLoader is just a modloader for your favourite city builder.
 
 ## setup
 donwload asm from https://repo1.maven.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar and place `asm-9.7.1.jar` in `lib/`. 
