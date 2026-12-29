@@ -25,7 +25,7 @@ now you can put TTModLoader.jar in the game folder alongside /mods or you can ru
 <br>``java -Dttml.dump=true -javaagent:/path/to/TTModLoader.jar=/path/to/mods -cp TheoTown66_win.lby info.flowersoft.theotown.desktop.DesktopLauncher <token>``
 
 ## docs
-docs are available in the [official site](https//ps2comrade.cc.cd/ttml/docs)
+docs are available in the [official site](https://ps2comrade.cc.cd/ttml/docs)
 
 ## licensing
 
