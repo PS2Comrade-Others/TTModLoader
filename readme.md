@@ -8,7 +8,7 @@ TTML (TTModLoader) is a lightweight bytecode modloader for TheoTown.
 
 Download ASM 9.7.1 from [https://repo1.maven.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar](https://repo1.maven.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar) and place `asm-9.7.1.jar` in `lib/`.
 > [!NOTE]
-> **JDK 21** is recommended. You can change the JDK version in the build shell scripts if needed, though proceed with caution.
+> **JDK 21** is recommended. You can change the JDK versions if needed, though proceed with caution.
 
 ## Build
 ### *Nix
