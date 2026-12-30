@@ -11,19 +11,29 @@ Download ASM 9.7.1 from [https://repo1.maven.org/maven2/org/ow2/asm/asm/9.7.1/as
 > **JDK 21** is recommended. You can change the JDK version in the build shell scripts if needed, though proceed with caution.
 
 ## Build
-
+### *Nix
 From the repo directory:
 
 ```
 ./build.sh                  # build the modloader
 ```
 
-Place your mods inside `mods/`, then build them individually:
+Place your mods inside `mods`, then build them individually:
 
 ```
 ./build_mod.sh <ModDir>     # build a specific mod
 ```
+### Windows
+Quite similar to *nix platforms
+```
+.\build.bat                  # build the modloader
+```
 
+Place your mods inside `mods`, then build them individually:
+
+```
+.\build_mod.bat <ModDir>     # build a specific mod
+```
 ## Run
 
 Placing `TTModLoader.jar` directly inside your game folder alongside `mods/` makes launching much simpler—you can skip long absolute paths and just pass `TTModLoader.jar=mods`.
@@ -33,7 +43,10 @@ Placing `TTModLoader.jar` directly inside your game folder alongside `mods/` mak
 ```
 ./run.sh
 ```
-
+Or, for Windows
+```
+.\run.bat
+```
 **Manual launch:**
 
 ```
