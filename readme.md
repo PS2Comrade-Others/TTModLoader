@@ -66,7 +66,7 @@ java -Dttml.dump=true -javaagent:/path/to/TTModLoader.jar=/path/to/mods -cp Theo
 
 ## Docs
 
-Full API and hook documentation is available on the [official site](https://ps2comrade.cc.cd/ttml/docs).
+Full API and hook documentation is available on the [official site](https://wiki.ps2comrade.cc.cd/doku.php/ttml/start).
 
 ## Licensing
 
